@@ -1,0 +1,6 @@
+id_tienda,id_producto,unidades_vendidas,unidades_solicitadas,promocion,epidemia,descuento,precio
+S001,P0012,109,0,0,0,10,91.25
+S003,P0003,98,0,0,0,5,81.4
+S004,P0015,57,0,1,0,25,82.52
+S003,P0015,142,0,0,1,0,114.71
+S002,P0007,72,0,0,0,5,26.82
